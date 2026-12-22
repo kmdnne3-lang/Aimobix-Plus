@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Aimobix Plus</string>
+    <string name="tagline">Fast • Secure • Freedom</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">خانه</string>
+    <string name="nav_services">سرویس‌ها</string>
+    <string name="nav_reports">گزارش‌ها</string>
+    <string name="nav_profile">پروفایل</string>
+    <string name="nav_settings">تنظیمات</string>
+    <string name="settings_title">تنظیمات</string>
+
+    <!-- Home -->
+    <string name="home_status_disconnected">اتصال برقرار نیست</string>
+    <string name="home_status_connected">اتصال برقرار است</string>
+    <string name="home_status_connecting">در حال اتصال…</string>
+    <string name="home_status_disconnecting">در حال قطع اتصال…</string>
+    <string name="home_status_error">خطا در اتصال</string>
+    <string name="home_subtitle">برای اتصال به VPN دکمه زیر را فشار دهید</string>
+    <string name="btn_connect">اتصال به VPN</string>
+    <string name="btn_disconnect">قطع اتصال</string>
+    <string name="btn_connecting">در حال اتصال…</string>
+    <string name="timer_label">مدت زمان اتصال</string>
+    <string name="usage_label">مصرف اینترنت</string>
+    <string name="ip_public">IP عمومی</string>
+    <string name="ip_unknown">0.0.0.0</string>
+    <string name="location_label">موقعیت:</string>
+    <string name="location_unknown">نامشخص</string>
+    <string name="location_fmt">%1$s • %2$s</string>
+    <string name="ip_fetching">در حال دریافت…</string>
+    <string name="ip_fetch_failed">دریافت ناموفق بود</string>
+    <string name="cd_settings">تنظیمات</string>
+    <string name="cd_details">جزئیات اتصال</string>
+
+    <!-- Connection details dialog -->
+    <string name="details_title">جزئیات اتصال</string>
+    <string name="details_success">اتصال موفق!</string>
+    <string name="details_body">شما با موفقیت به VPN متصل شدید</string>
+    <string name="row_ip">شما</string>
+    <string name="row_location">موقعیت</string>
+    <string name="row_method">روش اتصال</string>
+    <string name="row_duration">مدت زمان</string>
+    <string name="row_data">مصرف اینترنت</string>
+    <string name="btn_confirm">تایید</string>
+    <string name="btn_copy">کپی</string>
+    <string name="copied">کپی شد</string>
+
+    <!-- Services -->
+    <string name="services_title">سرویس‌ها</string>
+    <string name="services_header">چند سرویس در یک اپلیکیشن</string>
+    <string name="services_header_sub">انتخاب بهترین روش اتصال</string>
+    <string name="services_banner_title">سرویس جدید، به‌زودی!</string>
+    <string name="services_banner_sub">سرویس‌های جدید در نسخه‌های بعدی اضافه می‌شوند</string>
+    <string name="service_status_installed">پشتیبانی شده</string>
+    <string name="service_status_not_installed">نصب نشده</string>
+    <string name="service_not_installed_reason">این سرویس روی دستگاه شما نصب نشده است. برای استفاده از آن باید برنامه رسمی را نصب کنید؛ Aimobix Plus هیچ اتصال ساختگی و بدون مجوز ایجاد نمی‌کند.</string>
+    <string name="service_open">اجرای برنامه رسمی</string>
+    <string name="service_store">مشاهده در فروشگاه</string>
+    <string name="service_launch_failed">اجرای برنامه ممکن نشد؛ برنامه رسمی در دسترس نیست.</string>
+    <string name="service_lantern_desc">اتصال سریع و پایدار</string>
+    <string name="service_proton_desc">امنیت و حریم خصوصی بالا</string>
+    <string name="service_mozilla_desc">سرویس امن و مورد اعتماد موزیلا</string>
+
+    <!-- Servers -->
+    <string name="servers_title">انتخاب سرور</string>
+    <string name="btn_connect_server">اتصال به سرور</string>
+    <string name="server_type_dns">سرور DNS عمومی</string>
+    <string name="server_type_wg">سرور WireGuard شخصی</string>
+    <string name="latency_update">بروزرسانی تاخیرها</string>
+    <string name="latency_testing">در حال اندازه‌گیری…</string>
+    <string name="latency_ms">%1$d ms</string>
+    <string name="latency_failed">ناموفق</string>
+    <string name="add_server">افزودن سرور</string>
+    <string name="add_server_hint">پیکربندی WireGuard (wg-quick .conf) را اینجا وارد کنید…</string>
+    <string name="server_name_hint">نام سرور (اختیاری)</string>
+    <string name="server_added">سرور ذخیره شد</string>
+    <string name="server_invalid">پیکربندی WireGuard نامعتبر است</string>
+    <string name="server_deleted">سرور حذف شد</string>
+    <string name="confirm_delete_server">این سرور حذف شود؟</string>
+    <string name="wg_no_server_reason">قابلیت WireGuard غیرفعال است: هیچ پیکربندی واقعی ذخیره نشده. ابتدا یک سرور WireGuard معتبر اضافه کنید.</string>
+    <string name="method_dns">تغییر DNS محلی</string>
+    <string name="method_wg">WireGuard</string>
+    <string name="method_label">روش اتصال</string>
+
+    <!-- Settings -->
+    <string name="section_connection">تنظیمات اتصال</string>
+    <string name="dns_title">تنظیم DNS</string>
+    <string name="dns_fmt">%1$s</string>
+    <string name="dns_dialog_title">تنظیم DNS</string>
+    <string name="dns_primary">DNS اصلی</string>
+    <string name="dns_secondary">DNS دوم (اختیاری)</string>
+    <string name="dns_invalid">آدرس DNS نامعتبر است</string>
+    <string name="exceptions_title">برنامه‌های مستثنا</string>
+    <string name="exceptions_none">هیچ برنامه‌ای انتخاب نشده</string>
+    <string name="exceptions_count_fmt">%1$d برنامه انتخاب شده</string>
+    <string name="exceptions_note_dns">در حالت «تغییر DNS محلی»، ترافیک برنامه‌های انتخاب‌شده کاملاً از تونل خارج می‌شود.</string>
+    <string name="exceptions_note_wg">در حالت WireGuard، مستثناکردن هر برنامه توسط SDK رسمی پشتیبانی نمی‌شود؛ این قابلیت فقط در حالت DNS فعال است.</string>
+    <string name="notifications_title">اعلان‌های برنامه</string>
+    <string name="notifications_sub">نمایش وضعیت سرویس در نوار اعلان</string>
+    <string name="advanced_settings">تنظیمات پیشرفته</string>
+    <string name="settings_reports_link">مشاهده گزارش‌های اتصال</string>
+    <string name="section_appearance">ظاهر و شخصی‌سازی</string>
+    <string name="dark_mode_title">حالت تاریک</string>
+    <string name="dark_mode_system">سیستم</string>
+    <string name="dark_mode_on">روشن است</string>
+    <string name="dark_mode_off">خاموش است</string>
+    <string name="theme_select">رنگ دلخواه</string>
+    <string name="theme_select_title">انتخاب تم</string>
+    <string name="theme_purple">بنفش</string>
+    <string name="theme_blue">آبی</string>
+    <string name="theme_green">سبز</string>
+    <string name="theme_red">قرمز</string>
+    <string name="theme_yellow">طلایی</string>
+    <string name="theme_pink">صورتی</string>
+    <string name="btn_apply_theme">اعمال تم</string>
+    <string name="theme_applied">تم اعمال شد</string>
+    <string name="section_language">زبان</string>
+    <string name="language_title">زبان برنامه</string>
+    <string name="language_fa">فارسی</string>
+    <string name="language_en">English</string>
+    <string name="settings_saved">تنظیمات ذخیره شد</string>
+    <string name="btn_ok">تایید</string>
+    <string name="btn_cancel">لغو</string>
+    <string name="btn_save">ذخیره</string>
+    <string name="btn_delete">حذف</string>
+
+    <!-- Reports -->
+    <string name="reports_title">گزارش‌ها</string>
+    <string name="reports_tab_all">همه</string>
+    <string name="reports_tab_connections">اتصالات</string>
+    <string name="reports_tab_errors">خطاها</string>
+    <string name="reports_empty">گزارشی وجود ندارد</string>
+    <string name="btn_clear_logs">پاک‌کردن گزارش‌ها</string>
+    <string name="confirm_clear_logs">همه گزارش‌ها پاک شوند؟</string>
+    <string name="btn_export">خروجی گرفتن از گزارش‌ها</string>
+    <string name="logs_cleared">گزارش‌ها پاک شدند</string>
+    <string name="export_ok">گزارش با موفقیت ذخیره شد</string>
+    <string name="export_failed">ذخیره گزارش ناموفق بود</string>
+    <string name="log_connected">اتصال موفق</string>
+    <string name="log_failed">خطا در اتصال</string>
+    <string name="log_disconnected">اتصال قطع شد</string>
+    <string name="log_service">رویداد سرویس</string>
+    <string name="cd_clear">پاک کردن</string>
+
+    <!-- Profile -->
+    <string name="profile_title">پروفایل</string>
+    <string name="profile_guest">کاربر مهمان</string>
+    <string name="profile_account_info">اطلاعات حساب</string>
+    <string name="profile_account_desc">این برنامه حساب کاربری ابری ندارد و در حالت مهمان کار می‌کند. هیچ اطلاعات شخصی روی هیچ سروری ذخیره نمی‌شود؛ همه تنظیمات فقط روی همین دستگاه نگهداری می‌شوند.</string>
+    <string name="profile_app_settings">تنظیمات برنامه</string>
+    <string name="profile_about">درباره برنامه</string>
+    <string name="about_text">Aimobix Plus یک اپلیکیشن مدیریت اتصال امن با رابط کاربری مدرن است. تونل‌سازی با پروتکل استاندارد WireGuard و SDK رسمی، تغییر DNS با Android VPNService، ذخیره‌سازی رمزنگاری‌شده پیکربندی‌ها و گزارش‌های کاملاً محلی از ویژگی‌های آن است.</string>
+    <string name="profile_privacy">قوانین و حریم خصوصی</string>
+    <string name="privacy_text">• هیچ داده شخصی به سرورهای ناشناس ارسال نمی‌شود.\n• پیکربندی‌های WireGuard و کلیدهای خصوصی با EncryptedSharedPreferences رمزنگاری و ذخیره می‌شوند.\n• اطلاعات حساس هرگز در لاگ برنامه نوشته نمی‌شود.\n• برای نمایش IP عمومی و موقعیت تقریبی، یک درخواست HTTPS به سرویس ipwho.is ارسال می‌شود؛ این تنها ارتباط خارجی برنامه برای نمایش اطلاعات است.\n• گزارش‌های اتصال فقط روی دستگاه ذخیره می‌شوند و فقط با دستور شما خروجی گرفته می‌شوند.\n• برنامه فقط از SDKهای رسمی و مجاز استفاده می‌کند و قابلیت‌های بدون دسترسی، غیرفعال و با ذکر دلیل نمایش داده می‌شوند.</string>
+    <string name="profile_version">نسخه برنامه</string>
+    <string name="version_fmt">v%1$s</string>
+    <string name="profile_clear_data">پاک کردن داده‌های برنامه</string>
+    <string name="confirm_clear_data">همه تنظیمات، سرورهای ذخیره‌شده و گزارش‌ها پاک شوند؟</string>
+    <string name="data_cleared">داده‌ها پاک شدند</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_name">سرویس اتصال</string>
+    <string name="notif_title_connected">Aimobix Plus فعال است</string>
+    <string name="notif_text_connected">اتصال امن در حال اجرا است</string>
+    <string name="notif_action_disconnect">قطع اتصال</string>
+
+    <!-- Errors -->
+    <string name="error_vpn_permission">اجازه اتصال VPN داده نشد</string>
+    <string name="error_establish">ایجاد تونل ناموفق بود: %1$s</string>
+    <string name="error_no_config">هیچ پیکربندی WireGuard ذخیره نشده است</string>
+    <string name="error_invalid_dns">تنظیم DNS نامعتبر است</string>
+    <string name="error_unknown">خطای نامشخص</string>
+</resources>
